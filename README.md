@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Fast, pay-per-use data tools for documents, websites and CRM lead lists.</b><br>
-  Built and maintained by Amer Ankash.
+  Built and maintained by DocData Tools.
 </p>
 
 <p align="center">
