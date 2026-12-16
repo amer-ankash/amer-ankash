@@ -20,17 +20,17 @@ DocData Tools builds focused, high-performance tools that turn messy input into 
 - **Document extraction**: PDFs and scanned images to structured JSON, including tables.
 - **Web capture**: clean, full-page website screenshots and PDFs at scale.
 
-Every tool runs on the [Apify](https://apify.com/docdata-tools) platform: no installation, an API for every run, integrations with Make, Zapier, n8n and AI agents (MCP), and transparent pay-per-event pricing.
+Every tool runs on the [Apify](https://apify.com/docdata-tools) platform: no installation, an API for every run, integrations with Make, Zapier, n8n and AI agents (MCP), and transparent pricing shown on each tool's Store page.
 
 ### Published Apify Actors
 
 | Tool | Problem it solves | Key features | Price |
 |---|---|---|---|
-| [**CRM Lead List Auditor & Deduplicator**](https://apify.com/docdata-tools/lead-list-auditor) | Lead lists arrive full of duplicates, invalid addresses, `info@` mailboxes and the wrong job titles, and pollute the CRM. | Duplicate and syntax checks · role-mailbox and free-mail filters · whole-word job title matching with abbreviations (VP, CEO, CMO …) · max contacts per company · every rejected row has a reason · CSV upload or Apify dataset · 100k rows in seconds | $1 / 1,000 rows |
-| [**PDF & Image to Structured JSON (OCR + Tables)**](https://apify.com/docdata-tools/pdf-to-json) | Text and tables locked inside PDFs and scans cannot feed spreadsheets, databases or RAG pipelines. | Text layer first, automatic OCR fallback for scanned pages (EN, DE, FR, ES) · tables as rows and key/value records · per-page output for citations · partial results saved before timeouts | $1 / 1,000 text pages · $3 / 1,000 OCR pages |
-| [**Website Screenshot & PDF**](https://apify.com/docdata-tools/website-screenshot) | Screenshots at scale are hard: cookie banners, lazy images, very tall pages and bot blocks. | Full page with lazy-load scrolling · cookie banners from 30+ consent platforms hidden without clicking accept · desktop, laptop, tablet, mobile or custom size · PNG, JPEG or PDF · error pages are not charged | $8 / 1,000 screenshots |
+| [**CRM Lead List Auditor & Deduplicator**](https://apify.com/docdata-tools/lead-list-auditor) | Lead lists arrive full of duplicates, invalid addresses, `info@` mailboxes and the wrong job titles, and pollute the CRM. | Duplicate and syntax checks · role-mailbox and free-mail filters · whole-word job title matching with abbreviations (VP, CEO, CMO …) · max contacts per company · every rejected row has a reason · CSV upload or Apify dataset · 100k rows in seconds | [Pricing tab](https://apify.com/docdata-tools/lead-list-auditor/pricing) |
+| [**PDF & Image to Structured JSON (OCR + Tables)**](https://apify.com/docdata-tools/pdf-to-json) | Text and tables locked inside PDFs and scans cannot feed spreadsheets, databases or RAG pipelines. | Text layer first, automatic OCR fallback for scanned pages (EN, DE, FR, ES) · tables as rows and key/value records · per-page output for citations · partial results saved before timeouts | [Pricing tab](https://apify.com/docdata-tools/pdf-to-json/pricing) |
+| [**Website Screenshot & PDF**](https://apify.com/docdata-tools/website-screenshot) | Screenshots at scale are hard: cookie banners, lazy images, very tall pages and bot blocks. | Full page with lazy-load scrolling · cookie banners from 30+ consent platforms hidden without clicking accept · desktop, laptop, tablet, mobile or custom size · PNG, JPEG or PDF · error pages are not charged | [Pricing tab](https://apify.com/docdata-tools/website-screenshot/pricing) |
 
-Prices are set per event on Apify. Check each tool's page for the current pricing.
+Prices can change. The Pricing tab of each tool on Apify Store always shows the current price.
 
 ### Performance and privacy
 
