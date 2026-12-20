@@ -37,7 +37,7 @@ Prices can change. The Pricing tab of each tool on Apify Store always shows the 
 - **Lightweight by design.** The lead list auditor runs without a browser or proxy and audits 100,000 rows in seconds on 512 MB.
 - **No hidden data sharing.** Lead lists and documents are processed inside your own Apify run. The tools make no calls to third-party APIs, enrichment services or AI models with your data, and results stay in your own Apify storage, which you can delete at any time.
 - **GDPR-conscious.** Tools only process what you send them, keep no copies outside your run, and the lead auditor does no outside lookups of the people in your list.
-- **Fair billing.** You pay per processed unit. Failed pages and files are not charged, and each tool respects the maximum cost per run you set.
+- **No creator fees.** All three Actors have no separate creator fees: you only pay standard Apify platform usage costs, and each run respects the maximum cost per run you set.
 
 ### Samples
 
